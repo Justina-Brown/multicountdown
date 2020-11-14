@@ -1,4 +1,3 @@
-// Storage-agnostic adapter. Created because I may use indexedDB or some other data storage solution eventually
 // imports
 import data from '@/mock/data.json'
 
